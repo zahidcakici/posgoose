@@ -22,8 +22,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.esm.json && tsc -p tsconfig.types.json",
     "build:watch": "tsc -p tsconfig.cjs.json --watch",
-    "test": "TEST_DATABASE_URL=postgresql://posgoose:posgoose@localhost:5433/posgoose_test jest",
-    "test:watch": "TEST_DATABASE_URL=postgresql://posgoose:posgoose@localhost:5433/posgoose_test jest --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
     "lint": "tsc --noEmit"
   },
   "keywords": [
