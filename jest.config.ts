@@ -6,9 +6,8 @@ const config: Config = {
   roots: ['<rootDir>/tests'],
   testMatch: ['**/*.test.ts'],
   transform: {
-    '^.+\\.tsx?$': ['ts-jest', { tsconfig: 'tsconfig.json' }],
-    // uuid@14 ships ESM-only; compile it through ts-jest's Babel shim
-    '^.+\\.js$': ['ts-jest', { tsconfig: 'tsconfig.json' }],
+    '^.+\\.tsx?$': ['ts-jest', { tsconfig: 'tsconfig.test.json' }],
+    '^.+\\.js$': ['ts-jest', { tsconfig: 'tsconfig.test.json' }],
   },
   // Allow Jest to transform uuid (ESM-only package) instead of skipping it
   transformIgnorePatterns: ['/node_modules/(?!uuid)'],
